@@ -40,3 +40,4 @@ Die Idee mit dem Login kam, wie ich schon einmal erwähnt habe, etwas später, w
 <hr/>
 
 ### Bilder & Skizzen 🖼️
+![image](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/a2b3b579-6ec1-42c3-a32d-4b6c55b9ffe0)
