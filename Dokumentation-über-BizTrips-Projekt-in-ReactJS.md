@@ -41,3 +41,4 @@ Die Idee mit dem Login kam, wie ich schon einmal erwähnt habe, etwas später, w
 
 ### Bilder & Skizzen 🖼️
 ![image](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/a2b3b579-6ec1-42c3-a32d-4b6c55b9ffe0)
+![image](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/2eb78cea-8076-491b-b9cb-3b5e054d7a19)
