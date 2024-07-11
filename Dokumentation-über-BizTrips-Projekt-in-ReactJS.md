@@ -52,3 +52,7 @@ Die Idee mit dem Login kam, wie ich schon einmal erwähnt habe, etwas später, w
 ![Screenshot 2024-07-11 104334](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/355c1042-9e5e-4846-8574-80506d9d9960)
 ![Screenshot 2024-07-11 104406](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/d6d16977-15cb-45e4-8e3d-72a2f530a687)
 #### Logged in as User
+![image](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/9c393f40-919e-4e9d-b2b3-a05d11192675)
+#### Rent a Trip as User
+![Screenshot 2024-07-11 104719](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/4e25102e-a7af-441a-a83b-3f369165195c)
+![Screenshot 2024-07-11 104735](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/8abf105c-3f9a-4475-b061-8556146eb5a1)
