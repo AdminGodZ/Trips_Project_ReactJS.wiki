@@ -56,3 +56,7 @@ Die Idee mit dem Login kam, wie ich schon einmal erwähnt habe, etwas später, w
 #### Rent a Trip as User
 ![Screenshot 2024-07-11 104719](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/4e25102e-a7af-441a-a83b-3f369165195c)
 ![Screenshot 2024-07-11 104735](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/8abf105c-3f9a-4475-b061-8556146eb5a1)
+#### As Admin on a Card
+![Screenshot 2024-07-11 104942](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/0c39ba28-ff7d-48bc-8d4b-edc138622958)
+#### Editing Card as Admin
+![Screenshot 2024-07-11 105004](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/12e5b1a2-1dda-4e00-b50e-b5b7e8b411ef)
