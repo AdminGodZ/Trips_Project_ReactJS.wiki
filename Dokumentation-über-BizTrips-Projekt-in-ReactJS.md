@@ -48,3 +48,7 @@ Die Idee mit dem Login kam, wie ich schon einmal erwähnt habe, etwas später, w
 ![Screenshot 2024-07-11 095839](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/850e52dd-ae31-478c-9d77-8da3910bf60c)
 #### Darkmode Login
 ![Screenshot 2024-07-11 095858](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/8669f375-39c9-442d-9681-34dd598d9725)
+#### Logged in as Admin
+![Screenshot 2024-07-11 104334](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/355c1042-9e5e-4846-8574-80506d9d9960)
+![Screenshot 2024-07-11 104406](https://github.com/AdminGodZ/Trips_Project_ReactJS/assets/159120313/d6d16977-15cb-45e4-8e3d-72a2f530a687)
+#### Logged in as User
